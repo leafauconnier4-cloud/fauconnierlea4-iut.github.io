@@ -291,6 +291,19 @@ input, select, textarea {
 			}
 
 		}
+		.video-container {
+    width: 100%;
+    max-width: 600px;
+    margin: 30px auto;
+}
+
+.video-container video {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 8px;
+}
 
 /* Row */
 
